@@ -1,0 +1,13 @@
+invoice_id,customer_name,risk_score,risk_level,reasons
+INV0001,Customer 86,50,Medium,Duplicate Invoice ID
+INV0087,Customer 87,55,Medium,"Amount Mismatch, Missing Invoice Sequence"
+INV0088,Customer 88,20,Low,Future Invoice Date
+INV0089,Customer 89,130,Critical,"High Value Invoice, Credit Limit Exceeded, Risk Score Candidate"
+INV0090,,15,Low,Missing Customer Info
+INV0091,Customer 91,30,Medium,Negative Invoice Amount
+INV0095,Customer 95,25,Low,Tax Calculation Mismatch
+INV0096,Customer 96,40,Medium,Credit Limit Exceeded
+INV0097,Customer 97,15,Low,Outside Business Hours
+INV0098,Customer 98,20,Low,Inactive Customer Invoice
+INV9999,Customer 99,25,Low,Missing Invoice Sequence
+INV0100,Customer 100,180,Critical,"High Value Invoice, Tax Calculation Mismatch, Credit Limit Exceeded, Missing Invoice Sequence, Risk Score Candidate"
